@@ -434,6 +434,7 @@ This repository provides a curated list of papers analyzed in the survey, follow
 #### 4.1.1 Spatial Question Answering
 | Title | Year | Venue |
 | --- | --- | --- |
+| [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) | 2026 | arXiv |
 | [Thinking with Blueprints: Assisting Vision-Language Models in Spatial Reasoning via Structured Object Representation](https://arxiv.org/abs/2601.01984) | 2026 | arXiv |
 | [Map2Thought: Explicit 3D Spatial Reasoning via Metric Cognitive Maps](https://arxiv.org/abs/2601.11442) | 2026 | arXiv |
 | [Video2Layout: Recall and Reconstruct Metric-Grounded Cognitive Map for Spatial Reasoning](https://arxiv.org/abs/2511.16160) | 2025 | arXiv |
